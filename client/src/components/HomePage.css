@@ -1,0 +1,39 @@
+.home {
+  width: 85%;
+  margin: 0 auto;   /* this centers it */
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0px;
+  padding: 40px;
+  background: #f7f8f9;
+  align-items: center;
+}
+
+.home-wrapper {
+  padding: 20px;
+}
+
+.category-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.category-filter button {
+  padding: 8px 15px;
+  border: 1px solid #002f34;
+  background: white;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.category-filter button:hover {
+  background: #002f34;
+  color: white;
+}
+
+.home {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}

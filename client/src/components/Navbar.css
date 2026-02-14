@@ -1,0 +1,357 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f7f8f9;
+}
+
+/* =========================
+   TOP NAVBAR
+========================= */
+
+.navbar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 68px;
+  padding: 0 60px;
+  background: #f7f8f9;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Left Section */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Logo */
+.logo img {
+  height: 32px;
+  width: auto;
+  cursor: pointer;
+}
+
+/* =========================
+   LOCATION BOX
+========================= */
+
+.location-box {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  width: 180px;
+  border: 1px solid #9ea4a4;
+  border-radius: 30px;
+  padding: 0 10px;
+  background: white;
+  gap: 8px;
+}
+
+.location-box input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+  color: #272828;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+  display: flex;
+  align-items: center;
+  height: 44px;
+  width: 750px;
+  border: 1px solid #7b7d7d;
+  border-radius: 30px;
+  overflow: hidden;
+  background: white;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  padding: 0 15px;
+  width: 100%;
+  font-size: 14px;
+  color: #2d2f2f;
+}
+
+.search-box button {
+  margin-right: 3px;
+  border-radius: 30px;  
+  width: 50px;
+  height: 90%;
+  border: none;
+  background: #2565d5;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-icon {
+  color: #2565d5;
+  cursor: pointer;
+}
+.login {
+  display: flex;
+  flex-direction: column;  
+  align-items: center;      
+  text-decoration: none;
+  color: #1f3a6a;
+  font-size: 12px;
+  font-weight: 600;
+  gap: 2px;               
+}
+
+.wishlist {
+  display: flex;
+  flex-direction: column;   /* stack vertically */
+  align-items: center;      /* center icon + text */
+  text-decoration: none;
+  color: #1f3a6a;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  gap: 2px;
+}
+
+/* =========================
+   SELL BUTTON
+========================= */
+
+.sell-btn {
+  position: relative;
+  padding: 8px 22px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 14px;
+  background: white;
+  color: #002f34;
+  text-decoration: none;
+  border: 4px solid transparent;
+  background-clip: padding-box;
+  cursor: pointer;
+}
+
+/* Gradient Border */
+.sell-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 30px;
+  padding: 4px;
+  background: linear-gradient(90deg, #23e5db, #ffce32);
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.sell-btn:hover {
+  background: #002f34;
+  color: white;
+}
+
+/* =========================
+   BOTTOM NAVBAR
+========================= */
+
+.navbar-bottom {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  height: 48px;
+  padding: 0 60px;
+  background: white;
+  font-size: 14px;
+  color: #002f34;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.navbar-bottom span {
+  cursor: pointer;
+}
+
+.navbar-bottom span:hover {
+  color: #3a77ff;
+}
+
+/* All Categories */
+.all-cat {
+  background: none;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  color: #002f34;
+}
+
+.location-wrapper {
+  position: relative;
+}
+
+.location-dropdown {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  width: 180px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  z-index: 100;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.dropdown-item:hover {
+  background: #f2f4f5;
+}
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-icon {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 160px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.profile-dropdown a,
+.profile-dropdown .logout {
+  padding: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #333;
+}
+
+.profile-dropdown a:hover,
+.profile-dropdown .logout:hover {
+  background: #f2f2f2;
+}
+.profile-wrapper {
+  position: relative;
+}
+
+.avatar-circle {
+  width: 35px;
+  height: 35px;
+  background-color: #002f34;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.avatar-circle.large {
+  width: 50px;
+  height: 50px;
+  font-size: 20px;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 50px;
+  right: 0;
+  width: 250px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  z-index: 999;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.profile-dropdown a,
+.logout {
+  padding: 10px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.profile-dropdown a:hover,
+.logout:hover {
+  background: #f2f2f2;
+}
+
+.divider {
+  height: 1px;
+  background: #ddd;
+  margin: 10px 0;
+}
+
+.chat-icon img {
+  width: 40px;   /* change this size if you want */
+}
+
+.bell-icon img {
+  width: 20px;   /* change this size if you want */
+  height: 20px;
+}
+
+.login-link {
+  text-decoration: none;
+  color: black;
+}
+
+.login-content {
+  display: flex;
+  align-items: center;   /* vertical center */
+  justify-content: center; /* horizontal center */
+  gap: 6px;              /* space between icon and text */
+}
+

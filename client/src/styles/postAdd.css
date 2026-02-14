@@ -1,0 +1,122 @@
+.olx-wrapper {
+  background: #f2f4f5;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: "Roboto", sans-serif;
+}
+
+.category-box {
+  width: 900px;
+  margin: auto;
+  display: flex;
+  background: white;
+}
+
+.main-category,
+.sub-category {
+  width: 50%;
+}
+
+.cat-item,
+.sub-item {
+  padding: 18px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.cat-item:hover,
+.sub-item:hover {
+  background: #f7f8f9;
+}
+
+.form-box {
+  width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+}
+
+.section {
+  margin-top: 30px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  min-height: 100px;
+}
+
+.price-field,
+.phone-field {
+  display: flex;
+  border: 1px solid #ccc;
+}
+
+.price-field span,
+.phone-field span {
+  padding: 10px;
+  background: #f2f4f5;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+}
+
+.photo-box {
+  height: 100px;
+  border: 2px dashed #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.photo-box.highlight {
+  border-color: #002f34;
+}
+
+.post-btn {
+  margin-top: 40px;
+  width: 100%;
+  padding: 14px;
+  background: #002f34;
+  color: white;
+  border: none;
+}
+.photo-box {
+  height: 100px;
+  border: 2px dashed #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.remove-btn {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 2px 6px;
+  font-size: 14px;
+}

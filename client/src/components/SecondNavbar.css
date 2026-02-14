@@ -1,0 +1,87 @@
+.second-navbar {
+  display: flex;
+  align-items: center;
+  padding: 10px 40px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.all-category-btn {
+  font-weight:bolder;
+  font-size:small;
+  cursor: pointer;
+  position: relative;
+  margin-right: 20px;
+  background-color: rgb(8, 103, 212);
+  padding: 12px;
+  border-radius: 70px;
+  color: #ddd;
+}
+
+.mega-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  width: 100%;
+  max-width: 1200px;
+
+  background: #fff;
+  padding: 30px 40px;
+
+  display: flex;             /* 🔥 change to flex */
+  justify-content: space-between;
+  align-items: flex-start;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  z-index: 9999;
+}
+
+
+
+.mega-column h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.mega-link {
+  display: block;
+  margin-bottom: 8px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.mega-link:hover {
+  color: #002f34;
+  font-weight: 500;
+}
+
+.category-pills {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid rgb(111, 107, 107);
+
+  background: #ffffff;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.pill:hover {
+  background: #e0e0e0;
+}
+.all-link {
+  font-weight: bold;
+  color: #002f34;
+  margin-bottom: 15px;
+  display: block;
+}

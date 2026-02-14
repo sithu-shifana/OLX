@@ -1,0 +1,18 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+.error {
+  color: red;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.app {
+  min-height: 100vh;   /* full screen height */
+  display: flex;
+  flex-direction: column;
+}
+
+footer {
+  margin-top: auto;   /* pushes footer to bottom */
+}
